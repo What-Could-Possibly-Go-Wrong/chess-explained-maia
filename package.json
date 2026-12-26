@@ -1,0 +1,11 @@
+{
+  "name": "chess-explained-maia",
+  "version": "1.0.0",
+  "description": "Maia-3 als eigenständige UCI-Engine",
+  "license": "AGPL-3.0-or-later",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "build": "node build.mjs", "test": "node --test" },
+  "devDependencies": { "chess.js": "1.4.0", "esbuild": "0.28.1", "onnxruntime-web": "1.31.1" }
+}
